@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1280" viewBox="0 0 2100 1280">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="1050" y="36.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1a365d">Diagramme de raffinement des besoins fonctionnels</text>
+<text x="1050" y="62.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#4a5568">Système de Gestion du Télétravail (module Odoo Manage Remote)</text>
+<rect x="560" y="88" width="980" height="70" rx="10" ry="10" fill="#1a365d" stroke="#1a365d" stroke-width="0"/>
+<text x="1050" y="120.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">RF0  —  Gérer le télétravail</text>
+<text x="1050" y="142.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#bee3f8">Objectif : planifier, suivre et sécuriser le travail à distance</text>
+<line x1="1050" y1="158" x2="1050" y2="192" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="192" x2="1800.0" y2="192" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="192" x2="300.0" y2="220" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<rect x="65.0" y="220" width="470" height="58" rx="8" ry="8" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="0"/>
+<text x="300.0" y="254.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">RF1  Authentification</text>
+<line x1="300.0" y1="278" x2="300.0" y2="306" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="75.0" y="306" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+<rect x="75.0" y="306" width="7" height="52" fill="#2b6cb0" rx="7" ry="7"/>
+<rect x="79.0" y="306" width="6" height="52" fill="#2b6cb0"/>
+<text x="101.0" y="327.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2b6cb0">RF1.1</text>
+<text x="101.0" y="345.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">S'authentifier (email / mot de passe)</text>
+<line x1="300.0" y1="358" x2="300.0" y2="372" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="75.0" y="372" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+<rect x="75.0" y="372" width="7" height="52" fill="#2b6cb0" rx="7" ry="7"/>
+<rect x="79.0" y="372" width="6" height="52" fill="#2b6cb0"/>
+<text x="101.0" y="393.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2b6cb0">RF1.2</text>
+<text x="101.0" y="411.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Réinitialiser le mot de passe</text>
+<line x1="800.0" y1="192" x2="800.0" y2="220" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<rect x="565.0" y="220" width="470" height="58" rx="8" ry="8" fill="#2c7a7b" stroke="#2c7a7b" stroke-width="0"/>
+<text x="800.0" y="254.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">RF2  Demandes de télétravail</text>
+<line x1="800.0" y1="278" x2="800.0" y2="306" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="575.0" y="306" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2c7a7b" stroke-width="1.8"/>
+<rect x="575.0" y="306" width="7" height="52" fill="#2c7a7b" rx="7" ry="7"/>
+<rect x="579.0" y="306" width="6" height="52" fill="#2c7a7b"/>
+<text x="601.0" y="327.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2c7a7b">RF2.1</text>
+<text x="601.0" y="345.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Créer une demande (calendrier)</text>
+<line x1="800.0" y1="358" x2="800.0" y2="372" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="575.0" y="372" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2c7a7b" stroke-width="1.8"/>
+<rect x="575.0" y="372" width="7" height="52" fill="#2c7a7b" rx="7" ry="7"/>
+<rect x="579.0" y="372" width="6" height="52" fill="#2c7a7b"/>
+<text x="601.0" y="393.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2c7a7b">RF2.2</text>
+<text x="601.0" y="411.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Consulter le calendrier des demandes</text>
+<line x1="800.0" y1="424" x2="800.0" y2="438" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="575.0" y="438" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2c7a7b" stroke-width="1.8"/>
+<rect x="575.0" y="438" width="7" height="52" fill="#2c7a7b" rx="7" ry="7"/>
+<rect x="579.0" y="438" width="6" height="52" fill="#2c7a7b"/>
+<text x="601.0" y="459.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2c7a7b">RF2.3</text>
+<text x="601.0" y="477.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Approuver une demande</text>
+<line x1="800.0" y1="490" x2="800.0" y2="504" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="575.0" y="504" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2c7a7b" stroke-width="1.8"/>
+<rect x="575.0" y="504" width="7" height="52" fill="#2c7a7b" rx="7" ry="7"/>
+<rect x="579.0" y="504" width="6" height="52" fill="#2c7a7b"/>
+<text x="601.0" y="525.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2c7a7b">RF2.4</text>
+<text x="601.0" y="543.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Refuser une demande</text>
+<line x1="800.0" y1="556" x2="800.0" y2="570" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="575.0" y="570" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#2c7a7b" stroke-width="1.8"/>
+<rect x="575.0" y="570" width="7" height="52" fill="#2c7a7b" rx="7" ry="7"/>
+<rect x="579.0" y="570" width="6" height="52" fill="#2c7a7b"/>
+<text x="601.0" y="591.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2c7a7b">RF2.5</text>
+<text x="601.0" y="609.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Notifier l'employé par email</text>
+<line x1="1300.0" y1="192" x2="1300.0" y2="220" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<rect x="1065.0" y="220" width="470" height="58" rx="8" ry="8" fill="#c05621" stroke="#c05621" stroke-width="0"/>
+<text x="1300.0" y="254.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">RF3  Suivi d'activité</text>
+<line x1="1300.0" y1="278" x2="1300.0" y2="306" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="306" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="306" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="306" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="327.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.1</text>
+<text x="1101.0" y="345.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Enregistrer check-in / check-out</text>
+<line x1="1300.0" y1="358" x2="1300.0" y2="372" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="372" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="372" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="372" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="393.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.2</text>
+<text x="1101.0" y="411.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Capturer les applications + durée</text>
+<line x1="1300.0" y1="424" x2="1300.0" y2="438" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="438" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="438" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="438" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="459.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.3</text>
+<text x="1101.0" y="477.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Capturer les sites web + durée</text>
+<line x1="1300.0" y1="490" x2="1300.0" y2="504" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="504" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="504" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="504" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="525.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.4</text>
+<text x="1101.0" y="543.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Consulter la liste des présences</text>
+<line x1="1300.0" y1="556" x2="1300.0" y2="570" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="570" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="570" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="570" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="591.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.5</text>
+<text x="1101.0" y="609.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Consulter le rapport d'activités</text>
+<line x1="1300.0" y1="622" x2="1300.0" y2="636" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="636" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="636" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="636" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="657.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.6</text>
+<text x="1101.0" y="675.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Consulter les détails des pauses</text>
+<line x1="1300.0" y1="688" x2="1300.0" y2="702" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1075.0" y="702" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#c05621" stroke-width="1.8"/>
+<rect x="1075.0" y="702" width="7" height="52" fill="#c05621" rx="7" ry="7"/>
+<rect x="1079.0" y="702" width="6" height="52" fill="#c05621"/>
+<text x="1101.0" y="723.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#c05621">RF3.7</text>
+<text x="1101.0" y="741.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Consulter les rapports (Reporting)</text>
+<line x1="1800.0" y1="192" x2="1800.0" y2="220" stroke="#1a365d" stroke-width="2" stroke-linecap="round"/>
+<rect x="1565.0" y="220" width="470" height="58" rx="8" ry="8" fill="#9b2c2c" stroke="#9b2c2c" stroke-width="0"/>
+<text x="1800.0" y="254.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">RF4  Détection de fraude</text>
+<line x1="1800.0" y1="278" x2="1800.0" y2="306" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1575.0" y="306" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#9b2c2c" stroke-width="1.8"/>
+<rect x="1575.0" y="306" width="7" height="52" fill="#9b2c2c" rx="7" ry="7"/>
+<rect x="1579.0" y="306" width="6" height="52" fill="#9b2c2c"/>
+<text x="1601.0" y="327.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9b2c2c">RF4.1</text>
+<text x="1601.0" y="345.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Détecter les scripts (souris / clavier)</text>
+<line x1="1800.0" y1="358" x2="1800.0" y2="372" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1575.0" y="372" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#9b2c2c" stroke-width="1.8"/>
+<rect x="1575.0" y="372" width="7" height="52" fill="#9b2c2c" rx="7" ry="7"/>
+<rect x="1579.0" y="372" width="6" height="52" fill="#9b2c2c"/>
+<text x="1601.0" y="393.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9b2c2c">RF4.2</text>
+<text x="1601.0" y="411.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Alerter l'employé (popup local)</text>
+<line x1="1800.0" y1="424" x2="1800.0" y2="438" stroke="#4a5568" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1575.0" y="438" width="450" height="52" rx="7" ry="7" fill="#ffffff" stroke="#9b2c2c" stroke-width="1.8"/>
+<rect x="1575.0" y="438" width="7" height="52" fill="#9b2c2c" rx="7" ry="7"/>
+<rect x="1579.0" y="438" width="6" height="52" fill="#9b2c2c"/>
+<text x="1601.0" y="459.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9b2c2c">RF4.3</text>
+<text x="1601.0" y="477.0" text-anchor="start" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a202c">Alerter l'admin (canal Script Alerts)</text>
+<text x="1050" y="1225.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#4a5568">Chaque colonne est un raffinement indépendant : les liaisons sont uniquement verticales (aucun croisement).</text>
+<text x="1050" y="1248.0" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#2b6cb0">Aligné sur la démo : Attendances, Activity Report, Requests (calendrier), Approve/Reject, email, Script Alerts.</text>
+</svg>
