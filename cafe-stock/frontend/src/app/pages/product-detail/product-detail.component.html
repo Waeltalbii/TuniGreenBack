@@ -1,0 +1,52 @@
+@if (product) {
+  <section class="page">
+    <a class="back" routerLink="/products">Retour</a>
+    <div class="head">
+      <div>
+        <p class="sku">{{ product.sku }}</p>
+        <h1>{{ product.name }}</h1>
+        <p class="meta">{{ product.categoryName }}@if (product.origin) { · {{ product.origin }} }</p>
+      </div>
+      <a class="edit" [routerLink]="['/products', product.id, 'edit']">Modifier</a>
+    </div>
+
+    <div class="qty" [class.low]="product.lowStock">
+      <p>Stock actuel</p>
+      <strong>{{ product.quantityOnHand }} {{ unitLabels[product.unit] }}</strong>
+      <span>Seuil {{ product.minQuantity }} · Revient {{ product.costPrice | number: '1.2-2' }} TND</span>
+    </div>
+
+    <form (ngSubmit)="saveMovement()">
+      <h2>Nouveau mouvement</h2>
+      <div class="types">
+        @for (item of types; track item) {
+          <label [class.on]="type === item">
+            <input type="radio" name="type" [(ngModel)]="type" [value]="item" />
+            {{ movementLabels[item] }}
+          </label>
+        }
+      </div>
+      <label>Quantité <input type="number" min="0.001" step="0.001" name="quantity" [(ngModel)]="quantity" required /></label>
+      <label>Motif <input name="reason" [(ngModel)]="reason" placeholder="Réception, service, inventaire…" /></label>
+      @if (error) {
+        <p class="error">{{ error }}</p>
+      }
+      <button type="submit">Valider</button>
+    </form>
+
+    <h2>Historique</h2>
+    <ul>
+      @for (movement of movements; track movement.id) {
+        <li>
+          <div>
+            <strong>{{ movementLabels[movement.type] }}</strong>
+            <span>{{ movement.reason || '—' }}</span>
+          </div>
+          <b>{{ movement.type === 'OUT' || movement.type === 'WASTE' ? '-' : '+' }}{{ movement.quantity }}</b>
+        </li>
+      } @empty {
+        <li class="empty">Pas encore de mouvement.</li>
+      }
+    </ul>
+  </section>
+}

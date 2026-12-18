@@ -1,0 +1,45 @@
+<section class="page">
+  <div class="row">
+    <h1>Stock</h1>
+    <a class="btn" routerLink="/products/new">+ Produit</a>
+  </div>
+
+  <div class="filters">
+    <input type="search" placeholder="Rechercher un café, un SKU…" [(ngModel)]="query" />
+    <select [(ngModel)]="categoryId" (ngModelChange)="reload()">
+      <option value="">Toutes les catégories</option>
+      @for (category of categories; track category.id) {
+        <option [value]="category.id">{{ category.name }}</option>
+      }
+    </select>
+    <label class="check">
+      <input type="checkbox" [(ngModel)]="lowStockOnly" (ngModelChange)="reload()" />
+      Stock bas uniquement
+    </label>
+  </div>
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  <ul>
+    @for (product of filtered; track product.id) {
+      <li [class.low]="product.lowStock">
+        <a [routerLink]="['/products', product.id]">
+          <div>
+            <strong>{{ product.name }}</strong>
+            <span>{{ product.sku }} · {{ product.categoryName }}</span>
+          </div>
+          <div class="qty">
+            <b>{{ product.quantityOnHand }} {{ unitLabels[product.unit] }}</b>
+            @if (product.lowStock) {
+              <em>Alerte</em>
+            }
+          </div>
+        </a>
+      </li>
+    } @empty {
+      <li class="empty">Aucun produit.</li>
+    }
+  </ul>
+</section>

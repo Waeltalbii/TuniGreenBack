@@ -1,0 +1,11 @@
+backend/target/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.pglite/
+**/.DS_Store
+*.apk
+!releases/*.apk
+*.ipa
+android/app/build/

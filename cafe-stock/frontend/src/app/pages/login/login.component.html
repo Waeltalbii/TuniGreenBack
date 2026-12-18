@@ -1,0 +1,39 @@
+<div class="login">
+  <div class="card">
+    <p class="eyebrow">CafeStock</p>
+    <h1>Gestion de stock café</h1>
+    <p class="lead">Module Stock — catalogue, mouvements, alertes.</p>
+
+    <form (ngSubmit)="submit()">
+      <label>
+        Email
+        <input name="email" type="email" [(ngModel)]="email" autocomplete="username" required />
+      </label>
+      <label>
+        Mot de passe
+        <input name="password" type="password" [(ngModel)]="password" autocomplete="current-password" required />
+      </label>
+
+      <fieldset>
+        <legend>Mode</legend>
+        <label class="radio">
+          <input type="radio" name="mode" [(ngModel)]="mode" value="local" />
+          Téléphone / démo (données sur l'appareil)
+        </label>
+        <label class="radio">
+          <input type="radio" name="mode" [(ngModel)]="mode" value="api" />
+          API Spring (MySQL)
+        </label>
+      </fieldset>
+
+      @if (error) {
+        <p class="error">{{ error }}</p>
+      }
+
+      <button type="submit" [disabled]="loading">
+        {{ loading ? 'Connexion…' : 'Entrer' }}
+      </button>
+    </form>
+    <p class="hint">Compte démo : admin&#64;cafestock.tn / Admin123!</p>
+  </div>
+</div>
