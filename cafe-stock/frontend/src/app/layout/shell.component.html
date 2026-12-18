@@ -1,0 +1,19 @@
+<div class="shell">
+  <header>
+    <div>
+      <p class="brand">CafeStock</p>
+      <p class="mode">{{ auth.mode === 'local' ? 'Mode téléphone' : 'API Spring' }}</p>
+    </div>
+    <button type="button" class="ghost" (click)="auth.logout()">Sortir</button>
+  </header>
+
+  <main>
+    <router-outlet />
+  </main>
+
+  <nav>
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Accueil</a>
+    <a routerLink="/products" routerLinkActive="active">Stock</a>
+    <a routerLink="/movements" routerLinkActive="active">Mouvements</a>
+  </nav>
+</div>

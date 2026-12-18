@@ -1,0 +1,49 @@
+<section class="page">
+  <h1>Tableau de bord stock</h1>
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+  @if (dashboard) {
+    <div class="kpis">
+      <article>
+        <p>Produits</p>
+        <strong>{{ dashboard.productCount }}</strong>
+      </article>
+      <article class="warn">
+        <p>Alertes stock</p>
+        <strong>{{ dashboard.lowStockCount }}</strong>
+      </article>
+      <article>
+        <p>Valeur stock (TND)</p>
+        <strong>{{ dashboard.stockValue | number: '1.0-0' }}</strong>
+      </article>
+      <article>
+        <p>Mouvements</p>
+        <strong>{{ dashboard.movementCount }}</strong>
+      </article>
+    </div>
+  }
+
+  <div class="row">
+    <h2>Stock bas</h2>
+    <a routerLink="/products" [queryParams]="{ lowStock: '1' }">Voir le stock</a>
+  </div>
+
+  @if (lowStock.length === 0) {
+    <p class="empty">Aucun produit sous le seuil.</p>
+  } @else {
+    <ul class="list">
+      @for (product of lowStock; track product.id) {
+        <li>
+          <a [routerLink]="['/products', product.id]">
+            <div>
+              <strong>{{ product.name }}</strong>
+              <span>{{ product.sku }} · {{ product.categoryName }}</span>
+            </div>
+            <b>{{ product.quantityOnHand }} {{ unitLabels[product.unit] }}</b>
+          </a>
+        </li>
+      }
+    </ul>
+  }
+</section>

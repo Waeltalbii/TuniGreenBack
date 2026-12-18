@@ -1,0 +1,78 @@
+.page h1 {
+  font-family: var(--serif);
+  font-size: 30px;
+  margin: 8px 0 18px;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.kpis article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.kpis p,
+.row a,
+.empty,
+.list span {
+  color: var(--muted);
+  margin: 0;
+}
+
+.kpis strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.warn strong {
+  color: var(--danger);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 28px 0 12px;
+}
+
+.row h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.list span {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.error {
+  color: var(--danger);
+}

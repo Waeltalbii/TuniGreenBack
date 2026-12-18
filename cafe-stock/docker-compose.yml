@@ -1,0 +1,21 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: cafestock-mysql
+    environment:
+      MYSQL_DATABASE: cafestock
+      MYSQL_USER: cafe
+      MYSQL_PASSWORD: cafe
+      MYSQL_ROOT_PASSWORD: cafe-root
+    ports:
+      - "3306:3306"
+    volumes:
+      - cafestock-mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ucafe", "-pcafe"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  cafestock-mysql:
