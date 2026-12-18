@@ -1,6 +1,10 @@
 # Diagrammes UML — PFE Gestion du Télétravail (Manage Remote)
 
-Deux figures prêtes à coller dans le rapport Word (fond blanc, style académique).
+**Fichier Word à ouvrir directement :**
+[`Chapitre-diagrammes-UML-Manage-Remote.docx`](Chapitre-diagrammes-UML-Manage-Remote.docx)
+— les deux diagrammes corrigés y sont déjà insérés (pages paysage).
+
+Deux figures également disponibles à coller dans le rapport Word (fond blanc, style académique).
 
 | Fichier | Figure du rapport |
 | --- | --- |
