@@ -34,13 +34,11 @@ export class AuthService {
   async login(email: string, password: string, mode: AppMode): Promise<void> {
     this.storage().setItem(MODE_KEY, mode);
     if (mode === 'local') {
-      if (email.trim().toLowerCase() !== 'admin@cafestock.tn' || password !== 'Admin123!') {
-        throw new Error('Identifiants invalides');
-      }
+      const localEmail = email.trim() || 'stock@local';
       this.setSession({
         token: 'local-demo',
-        email: 'admin@cafestock.tn',
-        fullName: 'Admin Café',
+        email: localEmail,
+        fullName: 'Équipe café',
         role: 'ADMIN',
       });
       return;

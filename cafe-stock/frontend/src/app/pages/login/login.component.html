@@ -5,15 +5,6 @@
     <p class="lead">Module Stock — catalogue, mouvements, alertes.</p>
 
     <form (ngSubmit)="submit()">
-      <label>
-        Email
-        <input name="email" type="email" [(ngModel)]="email" autocomplete="username" required />
-      </label>
-      <label>
-        Mot de passe
-        <input name="password" type="password" [(ngModel)]="password" autocomplete="current-password" required />
-      </label>
-
       <fieldset>
         <legend>Mode</legend>
         <label class="radio">
@@ -26,6 +17,17 @@
         </label>
       </fieldset>
 
+      @if (mode === 'api') {
+        <label>
+          Email
+          <input name="email" type="email" [(ngModel)]="email" autocomplete="username" required />
+        </label>
+        <label>
+          Mot de passe
+          <input name="password" type="password" [(ngModel)]="password" autocomplete="current-password" required />
+        </label>
+      }
+
       @if (error) {
         <p class="error">{{ error }}</p>
       }
@@ -34,6 +36,6 @@
         {{ loading ? 'Connexion…' : 'Entrer' }}
       </button>
     </form>
-    <p class="hint">Compte démo : admin&#64;cafestock.tn / Admin123!</p>
+    <p class="hint">Le mode téléphone enregistre le stock sur cet appareil.</p>
   </div>
 </div>

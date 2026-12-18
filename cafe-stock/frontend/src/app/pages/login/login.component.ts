@@ -11,8 +11,8 @@ import { AuthService, AppMode } from '../../services/auth.service';
   styleUrl: './login.component.scss',
 })
 export class LoginComponent {
-  email = 'admin@cafestock.tn';
-  password = 'Admin123!';
+  email = '';
+  password = '';
   mode: AppMode = 'local';
   error = '';
   loading = false;
